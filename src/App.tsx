@@ -1,13 +1,13 @@
 
 //import './App.css'
-import BasicButtons from "./test"
+import BarsDataset from "./test"
 
 function App() {
 
 
   return (
     <>
-      <BasicButtons/>
+      <BarsDataset/>
   
   
     </>
